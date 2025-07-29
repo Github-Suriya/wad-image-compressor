@@ -1,0 +1,26 @@
+{
+  "name": "wad/image-compressor",
+  "description": "A lightweight PHP package to compress image files (JPEG, PNG, WebP) with adjustable quality or target size. Easily reduce file sizes in your PHP projects using pure GD.",
+  "type": "library",
+  "keywords": ["php", "image", "compression", "jpeg", "png", "compressor"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "We Are Developers",
+      "email": "suriyatkms1218.in@gmail.com",
+      "homepage": "https://suriyadev.in",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=7.2",
+    "ext-gd": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Wad\\ImageCompressor\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

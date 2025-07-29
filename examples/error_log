@@ -1,0 +1,8 @@
+[29-Jul-2025 17:01:16 UTC] PHP Fatal error:  Uncaught Error: Class "Wad\ImageCompressor\Compressor" not found in /home/suriyawe/img.suriyadev.in/examples/example.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/suriyawe/img.suriyadev.in/examples/example.php on line 7
+[29-Jul-2025 17:01:56 UTC] PHP Fatal error:  Uncaught Error: Class "Wad\ImageCompressor\Compressor" not found in /home/suriyawe/img.suriyadev.in/examples/example.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/suriyawe/img.suriyadev.in/examples/example.php on line 10

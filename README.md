@@ -29,7 +29,7 @@ A lightweight PHP package to compress image files (JPEG, PNG, WebP) with adjusta
 Install via Composer:
 
 ```bash
-composer require wad/image-compressor
+composer require wad/image-compressor:dev-master
 ```
 
 ---

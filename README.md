@@ -1,5 +1,8 @@
 # Image Compressor PHP Package
 
+[![CI](https://github.com/Github-Suriya/wad-image-compressor/actions/workflows/ci.yml/badge.svg)](https://github.com/Github-Suriya/wad-image-compressor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 A lightweight PHP package to compress image files (JPEG, PNG, WebP) with adjustable quality or target size. Easily reduce file sizes in your PHP projects using pure GD.
 
 ---
